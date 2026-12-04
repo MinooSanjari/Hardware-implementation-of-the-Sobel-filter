@@ -1,0 +1,42 @@
+# Vivado project & build artifacts
+fpga_ca1/
+.Xil/
+*.jou
+*.log
+*.str
+*.dcp
+*.bit
+*.bin
+*.ltx
+*.xpr
+*.runs/
+*.cache/
+*.sim/
+*.hw/
+*.ip_user_files/
+*.gen/
+
+# QuestaSim / ModelSim simulation artifacts
+work/
+transcript
+modelsim.ini
+*.wlf
+*.vstf
+wlft*
+vsim_stacktrace.vstf
+
+# Generated hex data files
+*.hex
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
