@@ -172,7 +172,7 @@ python Checker.py
 
 | Input Image (`input/1.png`) | Hardware Output (`results/1_hardware_sobel_result.png`) |
 | :---: | :---: |
-| <img src="input/1.png" alt="Input image" width="320"/> | <img src="results/hardware_sobel_result.png" alt="Hardware Sobel output" width="320"/> |
+| <img src="input/1.png" alt="Input image" width="320"/> | <img src="results/1_hardware_sobel_result.png" alt="Hardware Sobel output" width="320"/> |
 
 ---
 
