@@ -40,3 +40,6 @@ venv/
 Thumbs.db
 .vscode/
 .idea/
+
+# VRDocs engine directory
+.vrdocs/
