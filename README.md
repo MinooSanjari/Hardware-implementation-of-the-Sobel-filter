@@ -30,7 +30,7 @@ $$
 The resulting value $G$ is clamped (saturated) to the 8-bit unsigned range $[0, 255]$:
 
 $$
-\text{pixel\_out} = \begin{cases}
+G_{\text{out}} = \begin{cases}
 255, & \text{if } |G_x| + |G_y| > 255 \\
 |G_x| + |G_y|, & \text{otherwise}
 \end{cases}
